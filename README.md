@@ -118,6 +118,7 @@ Tools for outline, characters, and long-form story — novels as well as scripts
 - [ThiefMD](https://thiefmd.com/) - Markdown writing app with Fountain support
 - [RelationCanvas](https://relationcanvas.com/) - Map a cast and label each direction of a relationship. Free, no account
 - [Prewrite](https://prewrite.com) - Story planning tool with full screenplay writing built in. Imports Final Draft, Fountain and PDF; first story free
+- [ImagineYourBook](https://www.imagineyourbook.com/) - Browser app for drafting long-form novels and books (5k to 120k words) with a series story bible, manuscript rewrite, and Word/EPUB/Markdown export ($0 7-day trial with card, then $24.99/mo)
 
 ## Storyboarding and breakdown
 
