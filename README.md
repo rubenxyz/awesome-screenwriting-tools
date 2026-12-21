@@ -96,6 +96,7 @@ Full programs for writing a script. All of these have public source on GitHub.
 - [Fountain](https://fountain.io/) - Markup syntax for writing, editing and sharing screenplays in plain, human-readable, text
 - [Screenplain](http://www.screenplain.com/) - Convert Final Draft FDX and Fountain files to PDF or HTML
 - [Afterwriting](http://www.afterwriting.com) - Browser Fountain editor, PDF preview, and Final Draft to Fountain conversion
+- [Quarry](https://thestoryshack.com/writer/screenwriting-software/) - Browser screenplay editor with Fountain and Final Draft FDX import and export
 - [Screenwriter](http://proloser.github.io/screenwriter/) - Simple online screenwriting app
 - [Text Mechanic](https://textmechanic.com/) – Don't want to use RegEx? Here is your saviour for manipulating text
 - [Text Fixer](https://www.textfixer.com/) – Also a decent online text manipulator.
