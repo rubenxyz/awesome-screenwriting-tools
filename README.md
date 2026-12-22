@@ -116,6 +116,7 @@ Tools for outline, characters, and long-form story — novels as well as scripts
 - [novelWriter](https://novelwriter.io) - Plain-text editor built for writing novels, with a project tree and notes
 - [Kindling](https://kindlingwriter.com) - Fiction writing app that keeps the outline visible while you draft. Imports Scrivener, Plottr, yWriter, and Obsidian
 - [Warewoolf](http://warewoolf.org/) - Minimal novel editor meant to be used without a mouse
+- [Story Loom](https://hannes-software.com/story-loom/) - Outline screenplay scenes and hear offline multi-character table reads (proprietary, free edition).
 - [ThiefMD](https://thiefmd.com/) - Markdown writing app with Fountain support
 - [RelationCanvas](https://relationcanvas.com/) - Map a cast and label each direction of a relationship. Free, no account
 - [Prewrite](https://prewrite.com) - Story planning tool with full screenplay writing built in. Imports Final Draft, Fountain and PDF; first story free
