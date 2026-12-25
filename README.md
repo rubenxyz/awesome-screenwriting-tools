@@ -127,6 +127,7 @@ Tools for outline, characters, and long-form story — novels as well as scripts
 - [ScriptBreak](https://github.com/wassermanproductions/scriptbreak) - Break a script into scenes, elements, bibles, shot lists, and a timeline
 - [SceneFlow](https://github.com/taruma/SceneFlow) - Line up a screenplay with picture, and check that the cut matches the script
 - [Script Breakdown](https://www.inkwell.software/tools/script-breakdown) - Scene sheets, page eighths, cast and locations from a Fountain or FDX script, with CSV export, in the browser
+- [Seeli.ai Storyboard](https://seeli.ai/storyboard-ai) - Browser-based script-to-storyboard planner: turn a script into editable shot lists at 0 credits, lock character faces and voices, and render clips pay-as-you-go
 
 ## Interactive storytelling
 
